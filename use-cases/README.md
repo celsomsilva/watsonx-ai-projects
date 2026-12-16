@@ -1,26 +1,26 @@
 # Use Cases
 
-Esta seção contém aplicações reais de IA.
+This section contains real-world AI applications.
 
-## Exemplos
+## Examples
 
-- chatbots corporativos
-- sistemas de recomendação
-- análise de documentos
-- RAG aplicado
-- automação com agentes
+- enterprise chatbots
+- recommender systems
+- document analysis
+- applied RAG
+- agent-based automation
 
-## Objetivo
+## Objective
 
-Mostrar como arquiteturas e técnicas são aplicadas em problemas reais.
+Show how architectures and techniques are applied to real-world problems.
 
-## Conteúdo esperado
+## Expected Content
 
-- descrição do problema
-- arquitetura da solução
-- possíveis implementações
-- variações
+- problem description
+- solution architecture
+- possible implementations
+- variations
 
-## Contribuição
+## Contributing
 
-Projetos devem ter foco em aplicação prática e contexto real.
+Projects should focus on practical applications and real-world contexts.

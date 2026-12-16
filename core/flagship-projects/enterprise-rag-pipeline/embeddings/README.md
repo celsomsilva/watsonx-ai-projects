@@ -1,13 +1,13 @@
 # Embeddings
 
-Transformação de dados em vetores.
+Conversion of data into vectors.
 
-## Questões
+## Questions
 
-- modelo open-source vs Watsonx
-- versionamento de embeddings
+- open-source model vs. Watsonx
+- embedding versioning
 
 ## TODO
 
-- Definir modelo inicial
-- Criar exemplo simples
+- Define initial model
+- Create a simple example

@@ -1,24 +1,24 @@
 # Watsonx
 
-Esta seção reúne integrações, exemplos e experimentos com o ecossistema Watsonx.
+This section brings together integrations, examples, and experiments with the Watsonx ecosystem.
 
-## Foco
+## Focus
 
-- uso de LLMs via Watsonx.ai
+- using LLMs through Watsonx.ai
 - embeddings
-- integração com pipelines
-- uso de agentes e orquestração
+- pipeline integration
+- use of agents and orchestration
 
-## Objetivo
+## Objective
 
-Explorar como Watsonx pode ser utilizado em soluções reais de IA.
+Explore how Watsonx can be used in real-world AI solutions.
 
-## Conteúdo esperado
+## Expected Content
 
-- exemplos de integração
-- comparações com soluções open-source
-- arquiteturas utilizando Watsonx
+- integration examples
+- comparisons with open-source solutions
+- architectures using Watsonx
 
-## Contribuição
+## Contributing
 
-Contribuições podem incluir exemplos, integrações e análises do uso de Watsonx.
+Contributions may include examples, integrations, and analyses of Watsonx usage.

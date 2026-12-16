@@ -1,13 +1,13 @@
 # Generation
 
-Geração de respostas com LLM.
+Response generation with an LLM.
 
-## Considerações
+## Considerations
 
 - prompt design
-- contexto
+- context
 
 ## TODO
 
-- Criar exemplo básico de geração
-- Integrar com Watsonx (opcional)
+- Create a basic generation example
+- Integrate with Watsonx (optional)

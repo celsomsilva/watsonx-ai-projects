@@ -2,21 +2,21 @@
 
 ## Overview
 
-Este projeto define uma arquitetura inicial para um sistema de RAG (Retrieval-Augmented Generation) em ambiente enterprise.
+This project defines an initial architecture for an enterprise RAG (Retrieval-Augmented Generation) system.
 
-O objetivo NÃO é fornecer uma solução final, mas sim um **esqueleto evolutivo** para exploração, discussão e implementação colaborativa.
-
----
-
-## Problema
-
-Como construir um pipeline de RAG escalável, governável e observável em ambiente corporativo?
+The goal is NOT to provide a final solution, but an **evolving framework** for exploration, discussion, and collaborative implementation.
 
 ---
 
-## Arquitetura Proposta
+## Problem
 
-Componentes de alto nível:
+How can we build a scalable, governable, and observable RAG pipeline in an enterprise environment?
+
+---
+
+## Proposed Architecture
+
+High-level components:
 
 - Ingestion
 - Embeddings
@@ -27,67 +27,67 @@ Componentes de alto nível:
 
 ---
 
-## Estrutura do repositório
+## Repository Structure
 
 ```
 enterprise-rag-pipeline/
 
-  ingestion/   # entrada de dados (PDFs, bancos, APIs, documentos corporativos)
-  embeddings/  # transformação dos dados em vetores (modelos, estratégia, versionamento)
-  retrieval/   # busca de contexto relevante (top-k, filtros, reranking)
-  generation/  # geração de resposta com LLM (prompt, contexto, integração com Watsonx)
-  evaluation/  # avaliação e monitoramento (qualidade, métricas, logs, auditoria)
+  ingestion/   # data input (PDFs, databases, APIs, enterprise documents)
+  embeddings/  # conversion of data into vectors (models, strategy, versioning)
+  retrieval/   # relevant context retrieval (top-k, filters, reranking)
+  generation/  # LLM response generation (prompt, context, Watsonx integration)
+  evaluation/  # evaluation and monitoring (quality, metrics, logs, auditing)
 ```
 
 ---
 
-## Tecnologias sugeridas
+## Suggested Technologies
 
 - Python
 - Vector DB (FAISS, Pinecone, etc)
 - LLM (Watsonx / OpenAI / local)
-- LangChain ou pipeline customizado
+- LangChain or custom pipeline
 
 ---
 
-## Integração com Watsonx (Opcional)
+## Watsonx Integration (Optional)
 
 - Embeddings via Watsonx
 - LLM via Watsonx.ai
-- Camada de governança
+- Governance layer
 
 ---
 
-## Considerações de governança
+## Governance Considerations
 
-- Logging de queries/responses
-- Versionamento de prompts
-- Rastreabilidade das fontes
-- Métricas de avaliação
+- Query/response logging
+- Prompt versioning
+- Source traceability
+- Evaluation metrics
 
 ---
 
 ## Status
 
- Este projeto é um esqueleto inicial e está em evolução.
+ This project is an initial framework and is evolving.
 
 ---
 
 ## TODO
 
-- Implementar pipeline de ingestão
-- Definir estratégia de embeddings
-- Adicionar integração com vector store
-- Criar lógica de retrieval
-- Implementar métricas de avaliação
-- Integrar versão com Watsonx
-- Comparar com stack open-source
+- Implement ingestion pipeline
+- Define embedding strategy
+- Add vector store integration
+- Create retrieval logic
+- Implement evaluation metrics
+- Integrate a Watsonx version
+- Compare with an open-source stack
 
 ---
 
-## Contribuição
+## Contributing
 
-Contribuições são bem-vindas para expandir cada componente.
+Contributions are welcome to expand each component.
 
-Recomenda-se abrir uma issue antes de implementar grandes mudanças.
+Opening an issue before implementing major changes is recommended.
 

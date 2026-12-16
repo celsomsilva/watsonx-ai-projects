@@ -1,46 +1,46 @@
 # Contributing to watsonx-ai-projects
 
-Obrigado por considerar contribuir.
+Thank you for considering contributing.
 
 ---
 
-## Direção do repositório
+## Repository Direction
 
-Este repositório foca em:
-- arquitetura de IA
-- governança
-- aplicações reais em ambientes enterprise
+This repository focuses on:
+- AI architecture
+- governance
+- real-world applications in enterprise environments
 
-Contribuições devem estar alinhadas com esses objetivos.
-
----
-
-## Tipos de contribuição
-
-- projetos alinhados com arquitetura e governança
-- melhorias em projetos existentes
-- documentação técnica relevante
-- discussões estruturadas
+Contributions should align with these goals.
 
 ---
 
-## Propostas
+## Types of Contributions
 
-Para novos projetos, recomenda-se abrir uma issue antes de iniciar.
+- projects aligned with architecture and governance
+- improvements to existing projects
+- relevant technical documentation
+- structured discussions
+
+---
+
+## Proposals
+
+For new projects, opening an issue before getting started is recommended.
 
 ---
 
 ## Pull Requests
 
-Pull Requests podem não ser revisados ou aceitos caso não estejam alinhados com a proposta do repositório.
+Pull requests may not be reviewed or accepted if they do not align with the repository's purpose.
 
-Nem todas as contribuições receberão feedback individual.
+Not all contributions will receive individual feedback.
 
 ---
 
-## Regras básicas
+## Basic Rules
 
-- cada projeto deve ter sua própria estrutura
-- incluir README.md claro
-- evitar conteúdo superficial ou genérico
-- priorizar qualidade sobre quantidade
+- each project should have its own structure
+- include a clear README.md
+- avoid superficial or generic content
+- prioritize quality over quantity

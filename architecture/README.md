@@ -1,26 +1,26 @@
 # Architecture
 
-Esta seção contém padrões e referências de arquitetura para sistemas de Inteligência Artificial em ambientes enterprise.
+This section contains architecture patterns and references for AI systems in enterprise environments.
 
-O foco está em:
+The focus is on:
 
-- design de pipelines de IA
-- sistemas com LLMs
+- AI pipeline design
+- LLM-based systems
 - RAG architectures
-- integração com serviços e APIs
-- arquitetura distribuída e escalável
+- integration with services and APIs
+- distributed and scalable architecture
 
-## Objetivo
+## Objective
 
-Fornecer exemplos e discussões sobre como estruturar sistemas de IA de forma robusta.
+Provide examples and discussions on how to build robust AI systems.
 
-## Conteúdo esperado
+## Expected Content
 
-- diagramas de arquitetura
-- exemplos de pipelines
-- padrões de design
-- comparações entre abordagens
+- architecture diagrams
+- pipeline examples
+- design patterns
+- comparisons between approaches
 
-## Contribuição
+## Contributing
 
-Contribuições devem focar em arquitetura realista e aplicável em ambientes corporativos.
+Contributions should focus on realistic architectures applicable to enterprise environments.

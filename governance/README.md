@@ -1,31 +1,31 @@
 # Governance
 
-Esta seção aborda práticas de governança para sistemas de IA.
+This section covers governance practices for AI systems.
 
-## Foco
+## Focus
 
-- monitoramento de modelos
-- auditoria de decisões
-- versionamento de prompts e modelos
-- controle de dados e fontes
-- observabilidade
+- model monitoring
+- decision auditing
+- prompt and model versioning
+- data and source control
+- observability
 
-## Objetivo
+## Objective
 
-Garantir que sistemas de IA sejam:
+Ensure that AI systems are:
 
-- confiáveis
-- auditáveis
-- controláveis
-- seguros
+- reliable
+- auditable
+- controllable
+- secure
 
-## Conteúdo esperado
+## Expected Content
 
-- estratégias de logging
-- métricas de avaliação
-- controle de versões
-- práticas de compliance
+- logging strategies
+- evaluation metrics
+- version control
+- compliance practices
 
-## Contribuição
+## Contributing
 
-Contribuições devem trazer abordagens práticas e aplicáveis em ambiente enterprise.
+Contributions should provide practical approaches applicable to enterprise environments.

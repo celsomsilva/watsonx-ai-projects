@@ -1,14 +1,14 @@
 # Ingestion
 
-Responsável pela entrada de dados no sistema.
+Handles data input into the system.
 
-## Possíveis fontes
+## Possible Sources
 
 - PDFs
 - APIs
-- bancos de dados
+- databases
 
 ## TODO
 
-- Definir estratégia batch vs streaming
-- Implementar exemplo simples de ingestão
+- Define batch vs. streaming strategy
+- Implement a simple ingestion example

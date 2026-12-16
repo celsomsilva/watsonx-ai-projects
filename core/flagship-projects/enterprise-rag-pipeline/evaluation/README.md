@@ -1,13 +1,13 @@
 # Evaluation
 
-Avaliação e monitoramento do sistema.
+System evaluation and monitoring.
 
-## Métricas
+## Metrics
 
-- relevância
-- precisão
+- relevance
+- precision
 
 ## TODO
 
-- Definir métricas
-- Criar logging básico
+- Define metrics
+- Create basic logging

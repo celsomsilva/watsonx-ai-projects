@@ -1,13 +1,13 @@
 # Retrieval
 
-Busca de contexto relevante.
+Retrieval of relevant context.
 
-## Possíveis abordagens
+## Possible Approaches
 
 - top-k
 - reranking
 
 ## TODO
 
-- Implementar busca simples
-- Testar filtros por metadata
+- Implement basic search
+- Test metadata filters

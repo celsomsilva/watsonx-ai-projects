@@ -1,18 +1,18 @@
 # Community
 
-Esta seção contém contribuições da comunidade.
+This section contains community contributions.
 
-## Conteúdo
+## Content
 
-- projetos independentes
-- variações de arquiteturas
-- experimentos
-- ideias
+- independent projects
+- architecture variations
+- experiments
+- ideas
 
-## Objetivo
+## Objective
 
-Permitir que membros compartilhem soluções e explorações relacionadas ao tema do repositório.
+Allow members to share solutions and explorations related to the repository's focus.
 
-## Observação
+## Note
 
-Contribuições nesta seção não precisam seguir exatamente os padrões dos projetos core, mas devem manter qualidade e clareza.
+Contributions in this section do not need to follow the exact standards of the core projects, but should maintain quality and clarity.
